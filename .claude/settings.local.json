@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc -l D:/project/python/**/*.py D:/project/python/**/**/*.py)",
+      "Bash(find D:/project/python -name *.py -exec cat {} +)",
+      "Bash(ping -n 3 marketplace.visualstudio.com)",
+      "Bash(ping -n 3 gallery.vsassets.io)",
+      "Bash(nslookup gallery.vsassets.io)",
+      "Bash(curl:*)"
+    ]
+  }
+}
